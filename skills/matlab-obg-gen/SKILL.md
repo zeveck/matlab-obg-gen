@@ -89,7 +89,9 @@ Read each reference file when you reach its phase:
   the bug-hunter review, then report. **Propose first** when the change
   touches the core mechanic, needs cuts the person would see, or won't
   fit: reply with the plan, its character cost and the cut options, and
-  wait for their pick. The game is theirs now.
+  wait for their pick. Name each visible cut and what the player loses, and
+  offer a smaller version of the change as one of the options. The game is
+  theirs now.
 - **`--rounds n`** — design review rounds, 1-3 (default 1).
 - **`setup`** — only run the setup check and fix what's missing (Preflight
   step 0), then stop.

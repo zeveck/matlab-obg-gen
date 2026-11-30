@@ -21,7 +21,7 @@ test('marketplace lists the plugin from ./skills', () => {
 test('plugin.json is complete and points at the skill', () => {
   const p = json(join(plugin, '.claude-plugin', 'plugin.json'));
   assert.equal(p.name, 'matlab-obg-gen');
-  assert.match(p.version, /^\d{4}\.\d{1,2}\.\d{1,2}\.\d+$/);
+  assert.match(p.version, /^\d{4}\.\d{1,2}\.\d{1,2}(\.\d+)?$/);
   assert.equal(p.skills, './matlab-obg-gen');
   assert.ok(existsSync(join(plugin, 'LICENSE')));
 });

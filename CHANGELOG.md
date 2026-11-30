@@ -1,5 +1,17 @@
 # Changelog
 
+## 2026.11.30
+
+A lesson from a --change on a finished game ("Live Wire"): to fit a new
+mode, the "+points" popup on closed loops was cut as a minor trim, and the
+game was harder to read for it.
+
+- Cut order: rank cuts by what the player loses, not by characters saved.
+  Feedback that explains the rules or the score is core, not flair; pure
+  flourishes go before it.
+- `--change`: when proposing visible cuts, name what the player loses and
+  offer a smaller version of the change as an option.
+
 ## 2026.11.19.2
 
 Fixes from a review of 2026.11.19.1.

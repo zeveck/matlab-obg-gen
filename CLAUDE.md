@@ -35,8 +35,9 @@ MATLAB One-Button Game Mini Hack.
 
 ## Versions
 
-`plugin.json` uses date versions (`YYYY.MM.DD.N`). Bump it with every
-change to `skills/`, and add a line to `CHANGELOG.md`.
+`plugin.json` uses date versions (`YYYY.MM.DD`; add `.N` only for a
+second release on the same day). Bump it with every change to `skills/`,
+and add a line to `CHANGELOG.md`.
 
 ## Tests
 

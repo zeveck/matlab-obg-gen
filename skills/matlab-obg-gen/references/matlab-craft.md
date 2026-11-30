@@ -149,7 +149,11 @@ grows ~1.5x. A first draft of Ninefold that "looked" like 8k was 16.4k;
 - A local `mk = @(Z,c) patch(...)` lambda for repeated patch creation.
 - Keep state field names meaningful; people read the code.
 
-**When over budget, cut in this order**, measuring each step:
+**When over budget, cut in this order**, measuring each step. Within and
+across steps, rank cuts by what the player loses, not by characters saved:
+feedback that explains the rules or the score (what you earned and why, such
+as a "+points" popup on the thing that scored) is core, not flair; pure
+flourishes (particle bursts, extra glow) go before it.
 
 1. **Lossless compaction**: the same behaviour and look in fewer counted
    characters (merged statements, `deal`, string tables, fewer nesting
@@ -158,7 +162,8 @@ grows ~1.5x. A first draft of Ninefold that "looked" like 8k was 16.4k;
 2. **Code the player never sees**: duplicate branches, over-general
    helpers, attract-mode logic that could be simpler.
 3. **Wording**: shorter on-screen text (keep it clear).
-4. **Rule and score extras** that don't change how it plays.
+4. **Rule and score extras** that don't change how it plays (not the
+   feedback that shows the score).
 5. **Visual flair last.** People value the look most; propose such cuts
    rather than making them.
 
